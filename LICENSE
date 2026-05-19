@@ -1,0 +1,42 @@
+Research Software Attribution License 1.0
+
+Copyright (c) 2026 Nikita
+
+This repository contains research software and supporting documentation derived
+from the author's bachelor thesis work.
+
+Permission is granted to view, clone, fork, study, run, and modify this software
+for personal, academic, educational, and non-commercial research purposes,
+provided that all of the following conditions are met:
+
+1. Attribution
+   Any public use, publication, derivative work, presentation, benchmark,
+   demonstration, or redistributed copy based on this work must give clear
+   attribution to the original author and repository.
+
+2. Citation
+   Academic or research use must cite this repository using the citation metadata
+   provided in CITATION.cff when reasonably possible.
+
+3. Notice Preservation
+   Copyright notices, this license text, and citation metadata must not be
+   removed from redistributed copies or substantial derivatives.
+
+4. No Misrepresentation
+   You may not represent modified versions as the original author's work, and
+   you must clearly mark material changes.
+
+5. Commercial Use
+   Commercial use, paid redistribution, incorporation into proprietary products,
+   or use as part of a paid service requires prior written permission from the
+   copyright holder.
+
+6. No Warranty
+   The software is provided "as is", without warranty of any kind, express or
+   implied, including but not limited to the warranties of merchantability,
+   fitness for a particular purpose, and noninfringement. In no event shall the
+   author be liable for any claim, damages, or other liability arising from the
+   software or its use.
+
+This license is intentionally more restrictive than permissive open-source
+licenses. If you need broader rights, contact the copyright holder.

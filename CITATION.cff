@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use this repository in academic or public work, please cite it."
+title: "Annual Report NLP Pipeline"
+authors:
+  - given-names: "Nikita"
+    family-names: "Novikov"
+repository-code: "https://github.com/tanat0/annual-report-nlp-pipeline"
+version: "0.1.0"
+date-released: "2025-01-01"
+keywords:
+  - annual reports
+  - natural language processing
+  - sentiment analysis
+  - event study
+  - financial text analysis
+license: "custom-research-software-attribution-1.0"
