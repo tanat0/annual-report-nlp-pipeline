@@ -4,12 +4,29 @@
 [![Python](https://img.shields.io/badge/Python-3.10%2B-blue.svg)](https://www.python.org/)
 [![License](https://img.shields.io/badge/license-source--available-orange.svg)](LICENSE)
 
-Clean, reproducible pipeline for analyzing annual reports and connecting report-level
-language features with market reaction metrics.
+Reproducible research pipeline for analyzing annual reports and connecting
+report-level language features with market reaction metrics.
 
 This repository contains the reusable research code behind a 2025 thesis project.
 It excludes raw annual reports, copyrighted PDFs, model checkpoints, proprietary
 datasets, and generated thesis materials.
+
+## Repository Scope
+
+This repository is a sanitized public release of a larger private research
+workspace.
+
+The original workspace included raw annual reports, intermediate datasets, OCR
+experiments, model checkpoints, notebooks, and thesis-specific materials. These
+parts are intentionally excluded for copyright, reproducibility, and
+maintainability reasons.
+
+The public version focuses on the reusable engineering core: document parsing
+structure, feature extraction, transparent baseline methods, and reproducible
+pipeline components.
+
+The commit history of this repository starts from the cleaned public release and
+does not reflect the full private research iteration history.
 
 ## License And Citation
 
@@ -59,14 +76,6 @@ See [docs/methodology.md](docs/methodology.md) for the baseline methodology,
 limitations, and extension points. The current implementation uses transparent
 heuristics instead of hidden model checkpoints, so the project remains
 reproducible without private data or large ML artifacts.
-
-## Why This Shape
-
-The original research workspace mixed OCR experiments, model checkpoints, raw PDFs,
-intermediate datasets, notebooks, and thesis drafts. This repo keeps the reusable
-engineering core small and testable. Extraction and sentiment are explicit adapter
-boundaries: the public baseline stays lightweight, while OCR and transformer
-sentiment can be added later without making them mandatory runtime dependencies.
 
 ## Quick Start
 
